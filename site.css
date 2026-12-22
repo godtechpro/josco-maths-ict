@@ -1,0 +1,269 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F3F6F9;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background: #172B4D;
+    color: #FFFFFF;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #D5DFEA;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.header nav a:hover {
+    color: #58C4A8;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    background: #24476B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto 20px;
+    color: #E5EDF5;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    background: #2D8A78;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-box button:hover {
+    background: #226D5E;
+}
+
+/* ACADEMIC LEVELS */
+.courses {
+    padding: 55px 7%;
+}
+
+.courses h2 {
+    font-size: 26px;
+    color: #172B4D;
+    margin-bottom: 12px;
+}
+
+.courses > p {
+    margin-bottom: 25px;
+}
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* LEVEL CARDS */
+.card {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #E0E6ED;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(23, 43, 77, 0.09);
+}
+
+.card h3 {
+    color: #172B4D;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    color: #526174;
+}
+
+.card a {
+    display: inline-block;
+    background: #2D8A78;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.card a:hover {
+    background: #226D5E;
+}
+
+/* FOOTER */
+.footer {
+    background: #172B4D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer h3 {
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 14px;
+    color: #D5DFEA;
+    margin: 5px 0;
+}
+
+/* NO SEARCH RESULTS */
+#noResults {
+    margin-top: 20px;
+    color: #FFFFFF;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .header nav.show {
+        display: flex;
+    }
+
+    .welcome {
+        padding: 60px 18px;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .courses {
+        padding: 40px 6%;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-container img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.brand-text h2 {
+    font-size: 18px;
+    margin: 0;
+    color: white;
+}
+
+.brand-text p {
+    font-size: 11px;
+    margin: 4px 0 0;
+    color: white;
+}

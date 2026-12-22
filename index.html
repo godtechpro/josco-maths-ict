@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> JOSCO MATHS/ICT | Past Questions Repository</title>
+
+    <link rel="stylesheet" href="site.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <h2>JOSCO MATHS/ICT</h2>
+            <p>Academic Resource Centre</p>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="#levels">Academic Levels</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Welcome Section -->
+    <section class="welcome" id="home">
+
+        <h1>MATHS/ICT Past Questions Repository</h1>
+
+        <p>
+            A central place to access and download past examination
+            questions for MATHS/ICT students.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search academic levels..."
+                oninput="searchResources()">
+
+            <button onclick="searchResources()">Search</button>
+
+            <button onclick="clearSearch()">Clear</button>
+
+        </div>
+
+        <p id="noResults" style="display:none;">
+            No matching academic level found.
+        </p>
+
+    </section>
+
+
+    <!-- Academic Levels -->
+    <section class="courses" id="levels">
+
+        <h2>Academic Levels</h2>
+
+        <p>Select your current academic level to access past questions.</p>
+
+        <div class="course-list">
+
+            <div class="card level-card">
+
+                <h3>Level 200</h3>
+
+                <p>
+                    Access past examination questions
+                    for second-year students.
+                </p>
+
+                <a href="level200.html">Explore Level 200</a>
+
+            </div>
+
+
+            <div class="card level-card">
+
+                <h3>Level 300</h3>
+
+                <p>
+                    Access past examination questions
+                    for third-year students.
+                </p>
+
+                <a href="level300.html">Explore Level 300</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="courses" id="about">
+
+        <h2>About the Repository</h2>
+
+        <p>
+            The MATHS/ICT Academic Resource Centre is designed
+            to provide students with convenient access to past
+            examination questions. Students can explore available
+            papers by academic level, semester and course.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>MATHS/ICT Academic Resource Centre</h3>
+
+        <p>Supporting learning through accessible academic resources.</p>
+
+        <p>&copy; 2026 MATHS/ICT. GODTECH CREATIONS.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
